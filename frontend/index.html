@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BuilderPulse · South India Real Estate</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-icon">🏗️</span>
+        <div>
+          <h1>BuilderPulse</h1>
+          <div class="brand-sub">South India · Real-time</div>
+        </div>
+      </div>
+      <div class="header-right">
+        <span class="live-badge"><span class="pulse-dot"></span>LIVE</span>
+        <span class="last-updated" id="lastUpdated">—</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="toolbar">
+      <div class="city-filters" id="cityFilters">
+        <button class="filter-btn active" data-city="all">All</button>
+        <button class="filter-btn" data-city="Bangalore">Bangalore</button>
+        <button class="filter-btn" data-city="Chennai">Chennai</button>
+        <button class="filter-btn" data-city="Hyderabad">Hyderabad</button>
+        <button class="filter-btn" data-city="Kochi">Kochi</button>
+        <button class="filter-btn" data-city="Kerala">Kerala</button>
+        <button class="filter-btn" data-city="Pune">Pune</button>
+      </div>
+      <div class="toolbar-right">
+        <div class="stats-chips" id="statsChips"></div>
+        <button class="scrape-btn" id="scrapeBtn" onclick="triggerScrape()">↻ Scrape Now</button>
+      </div>
+    </div>
+
+    <div class="count-bar" id="countBar"></div>
+
+    <div class="grid" id="grid">
+      <div class="skeleton-card"></div>
+      <div class="skeleton-card"></div>
+      <div class="skeleton-card"></div>
+      <div class="skeleton-card"></div>
+      <div class="skeleton-card"></div>
+      <div class="skeleton-card"></div>
+    </div>
+
+    <div class="empty-state" id="emptyState" style="display:none">
+      <div class="empty-icon">🏙️</div>
+      <h3>No opportunities found</h3>
+      <p>Click <strong>↻ Scrape Now</strong> to fetch the latest builder launches.</p>
+    </div>
+  </main>
+
+  <footer>
+    Auto-refreshes every 2 min · Powered by Google News · Builder launches South India
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
